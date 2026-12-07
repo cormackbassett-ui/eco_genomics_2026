@@ -1,0 +1,23 @@
+
+VCFtools - UNKNOWN
+(C) Adam Auton and Anthony Marcketta 2009
+
+Parameters as interpreted:
+	--gzvcf /gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/mydata//Lottia_gigantea_flt3_sub0.01.vcf.gz
+	--weir-fst-pop pops/ASU.txt
+	--weir-fst-pop pops/VAN.txt
+	--keep pops/ASU.txt
+	--keep pops/VAN.txt
+	--out fst/pairwise/ASU_vs_VAN
+
+Using zlib version: 1.2.11
+Warning: Expected at least 2 parts in INFO entry: ID=AC,Number=A,Type=Integer,Description="Allele count in genotypes for each ALT allele, in the same order as listed">
+Warning: Expected at least 2 parts in INFO entry: ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-forward , ref-reverse, alt-forward and alt-reverse bases">
+Warning: Expected at least 2 parts in INFO entry: ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-forward , ref-reverse, alt-forward and alt-reverse bases">
+Keeping individuals in 'keep' list
+After filtering, kept 57 out of 553 Individuals
+Outputting Weir and Cockerham Fst estimates.
+Weir and Cockerham mean Fst estimate: 0.016648
+Weir and Cockerham weighted Fst estimate: 0.02084
+After filtering, kept 18116 out of a possible 18116 Sites
+Run Time = 1.00 seconds

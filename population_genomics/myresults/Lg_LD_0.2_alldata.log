@@ -1,0 +1,52 @@
+PLINK v1.9.0-b.7.7 64-bit (22 Oct 2024)
+Options in effect:
+  --allow-extra-chr
+  --double-id
+  --extract Lg_LD_0.2.prune.in
+  --make-bed
+  --out /gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata
+  --pca
+  --set-missing-var-ids @:#
+  --vcf Lottia_gigantea_pl_flt3.renamed.vcf.gz
+
+Hostname: node316.cluster
+Working directory: /gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/mydata
+Start time: Tue Oct 20 17:26:59 2026
+
+Random number seed: 1792531619
+1031010 MB RAM detected; reserving 515505 MB for main workspace.
+--vcf:
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata-temporary.bed
++
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata-temporary.bim
++
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata-temporary.fam
+written.
+1821750 variants loaded from .bim file.
+1821750 missing IDs set.
+553 people (0 males, 0 females, 553 ambiguous) loaded from .fam.
+Ambiguous sex IDs written to
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata.nosex
+.
+--extract: 17011 variants remaining.
+Using 1 thread.
+Before main variant filters, 553 founders and 0 nonfounders present.
+Calculating allele frequencies... done.
+Total genotyping rate is 0.839909.
+17011 variants and 553 people pass filters and QC.
+Note: No phenotypes present.
+Relationship matrix calculation complete.
+--pca: Results saved to
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata.eigenval
+and
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata.eigenvec
+.
+--make-bed to
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata.bed
++
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata.bim
++
+/gpfs1/home/c/k/ckbasset/projects/eco_genomics_2026/population_genomics/myresults/Lg_LD_0.2_alldata.fam
+... done.
+
+End time: Tue Oct 20 17:28:21 2026
